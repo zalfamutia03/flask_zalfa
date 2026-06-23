@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+Prediksi Diabetes
+</title>
+
+</head>
+
+
+<body>
+
+
+<h2>
+Prediksi Diabetes
+</h2>
+
+
+<form action="/predict" method="post">
+
+
+<input name="preg" placeholder="Pregnancies"><br><br>
+
+<input name="glu" placeholder="Glucose"><br><br>
+
+<input name="bp" placeholder="Blood Pressure"><br><br>
+
+<input name="skin" placeholder="Skin Thickness"><br><br>
+
+<input name="insulin" placeholder="Insulin"><br><br>
+
+<input name="bmi" placeholder="BMI"><br><br>
+
+<input name="dpf" placeholder="Diabetes Pedigree Function"><br><br>
+
+<input name="age" placeholder="Age"><br><br>
+
+
+<button type="submit">
+Predict
+</button>
+
+
+</form>
+
+
+{% if prediction %}
+
+<h3>
+Hasil:
+{{prediction}}
+</h3>
+
+{% endif %}
+
+
+</body>
+
+</html>
